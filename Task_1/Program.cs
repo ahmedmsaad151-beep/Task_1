@@ -1,4 +1,4 @@
-﻿namespace SolveChallenge1
+﻿namespace Task_1
 {
     internal class Program
     {
